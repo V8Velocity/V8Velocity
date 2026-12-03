@@ -34,7 +34,7 @@ name       : Shivam
 handle     : V8Velocity
 university : Lovely Professional University (LPU)
 degree     : B.Tech — Computer Science Engineering
-cgpa       : 7.68
+cgpa       : 7.82
 seeking    : Full-Stack Developer Internships & Entry-level Roles
 targets    : Google, Amazon, Microsoft, product-based companies
 interests  : [Real-time Systems, Scalable Architecture, Competitive Programming]
