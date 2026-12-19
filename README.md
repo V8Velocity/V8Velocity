@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Dark terminal header wave (crisp in both Light & Dark GitHub modes) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e3a2f,100:0d1117&height=200&section=header&text=V8Velocity&fontSize=62&fontColor=00ff88&fontAlignY=38&desc=Full-Stack%20Engineer%20%C2%B7%20Systems%20%26%20Security%20Builder%20%C2%B7%20CP&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<!-- Dark terminal header wave (fixed: no '&' inside desc) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e3a2f,100:0d1117&height=200&section=header&text=V8Velocity&fontSize=62&fontColor=00ff88&fontAlignY=38&desc=Full-Stack%20Engineer%20%C2%B7%20Security%20%C2%B7%20Competitive%20Programmer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 
 <!-- High-contrast typing SVG -->
 <a href="https://github.com/V8Velocity">
@@ -53,7 +53,7 @@ interests  : [Real-Time Systems, Scalable Architecture, Attack Surface Security,
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ [AegisGraph](https://github.com/V8Velocity/AegisGraph)
+### 🛡️ [AegisGraph](https://github.com/V8Velocity)
 > Attack Surface & Supply-Chain Intelligence · *AUreka Hackathon Prototype*
 
 An AI-assisted external attack surface and supply-chain intelligence platform built for banking sandboxes to map blast radius, shadow assets, and posture drift.
@@ -94,7 +94,7 @@ A full-stack P2P marketplace for owner-verified cars and bikes combining interac
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 [SwasthyaSetu](https://github.com/V8Velocity/HealthCare)
+### 🏥 [SwasthyaSetu](https://github.com/V8Velocity)
 > Public Health Surveillance & Analytics Platform
 
 A full-stack Django surveillance system built for rapid public health case reporting, district-level trend analytics, and administrative oversight.
@@ -113,7 +113,7 @@ A full-stack Django surveillance system built for rapid public health case repor
 </td>
 <td width="50%" valign="top">
 
-### 🌍 [Envizio](https://github.com/V8Velocity/auto-climate)
+### 🌍 [Envizio](https://github.com/V8Velocity)
 > Real-Time 3D Climate Monitoring Platform
 
 A geospatial climate monitoring platform pairing 3D globe visualization with live WebSocket telemetry and ML-driven weather trend forecasting.
@@ -187,9 +187,9 @@ A geospatial climate monitoring platform pairing 3D globe visualization with liv
 
 <br/><br/>
 
-<!-- Clean dark-framed Stats + Top Languages (rank hidden, Jupyter/HTML/CSS excluded) -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=V8Velocity&show_icons=true&theme=github_dark&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=e6edf3&border_color=1f2937&include_all_commits=true&count_private=true&hide_rank=true&cache_seconds=1800" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=V8Velocity&layout=compact&theme=github_dark&bg_color=0d1117&title_color=00ff88&text_color=e6edf3&border_color=1f2937&langs_count=6&hide=jupyter%20notebook,html,css&cache_seconds=1800" alt="Top Languages" />
+<!-- Fixed Stats + Top Languages side-by-side -->
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=V8Velocity&show_icons=true&theme=github_dark&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=e6edf3&border_color=1f2937&count_private=true&hide_rank=true&cache_seconds=1800" alt="GitHub Stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=V8Velocity&layout=compact&theme=github_dark&bg_color=0d1117&title_color=00ff88&text_color=e6edf3&border_color=1f2937&langs_count=6&hide=jupyter%20notebook,html,css,mako,dockerfile&cache_seconds=1800" alt="Top Languages" />
 
 <br/>
 
@@ -197,11 +197,6 @@ A geospatial climate monitoring platform pairing 3D globe visualization with liv
 <a href="https://github.com/V8Velocity">
   <img src="https://streak-stats.demolab.com?user=V8Velocity&theme=dark&background=0d1117&border=1f2937&ring=00ff88&fire=00e5ff&currStreakLabel=00ff88" alt="GitHub Streak" />
 </a>
-
-<br/>
-
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=V8Velocity&bg_color=0d1117&color=00ff88&line=00e5ff&point=ffffff&area=true&hide_border=false" alt="Activity Graph" width="100%" />
 
 </div>
 
